@@ -1,4 +1,4 @@
-package Util;
+package com.platzi.javatests.Util;
 
 public class StringUtil {
 
